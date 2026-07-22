@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Алиса AI — встроенный ассистент для Android</title>
+  <meta name="description" content="Спросил — и сразу ответ. Алиса AI стала встроенным ассистентом Android: всегда под рукой и отвечает на сложные вопросы." />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-auth="locked">
+  <div class="auth-overlay" data-auth-overlay aria-hidden="false">
+    <form class="auth-card" data-auth-form autocomplete="off">
+      <h1 class="auth-title">алиса ai</h1>
+      <p class="auth-caption">Введите пароль для доступа</p>
+      <input class="auth-input" type="password" name="password" placeholder="Пароль" data-auth-input />
+      <button class="auth-submit" type="submit">войти</button>
+      <p class="auth-error" data-auth-error></p>
+    </form>
+  </div>
+
+  <div class="stage">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Алиса AI">
+        <svg class="brand-chevron" viewBox="0 0 8 14" fill="none" aria-hidden="true">
+          <path d="M7 1L2 7L7 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <img class="brand-mark" src="assets/logos/alisa_logo.svg" alt="" width="22" height="22" />
+        <span class="brand-name">алиса ai</span>
+      </a>
+      <button class="icon-btn" type="button" aria-label="Меню" data-menu>
+        <svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3.5 10C4.88071 10 6 11.1193 6 12.5V13.5C6 14.8807 4.88071 16 3.5 16H2.5C1.11929 16 0 14.8807 0 13.5V12.5C6.44266e-08 11.1193 1.11929 10 2.5 10H3.5ZM13.5 10C14.8807 10 16 11.1193 16 12.5V13.5C16 14.8807 14.8807 16 13.5 16H12.5C11.1193 16 10 14.8807 10 13.5V12.5C10 11.1193 11.1193 10 12.5 10H13.5ZM3.5 0C4.88071 6.44255e-08 6 1.11929 6 2.5V3.5C6 4.88071 4.88071 6 3.5 6H2.5C1.11929 6 0 4.88071 0 3.5V2.5C6.44266e-08 1.11929 1.11929 0 2.5 0H3.5ZM13.5 0C14.8807 6.44255e-08 16 1.11929 16 2.5V3.5C16 4.88071 14.8807 6 13.5 6H12.5C11.1193 6 10 4.88071 10 3.5V2.5C10 1.11929 11.1193 0 12.5 0H13.5Z" fill="currentColor"/>
+        </svg>
+      </button>
+    </header>
+
+    <main id="top" class="hero">
+      <h1 class="hero-title" data-animate-title aria-label="Спросил — и сразу ответ. Алиса AI стала встроенным ассистентом Android: всегда под рукой и отвечает на сложные вопросы">
+        <!-- filled by JS -->
+      </h1>
+
+      <a class="btn hero-cta" href="#install" data-cta>
+        сделать ассистентом
+      </a>
+
+      <div class="hero-phone" aria-hidden="true" data-phone>
+        <img class="hero-phone__img" src="assets/figma/phone-full.png" alt="" width="820" height="478" />
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
