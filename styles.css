@@ -537,7 +537,7 @@ button {
   bottom: auto;
   width: min(624px, 43.3vw);
   transform: translateY(110%) rotate(-8deg);
-  transform-origin: 50% 0%;
+  transform-origin: 50% 20%;
   filter: drop-shadow(var(--shadow-phone));
   pointer-events: none;
   will-change: transform;

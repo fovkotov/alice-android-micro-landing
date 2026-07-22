@@ -250,11 +250,20 @@
         return;
       }
 
+      // Force start pose: below + -8°, then fly to rest + -1°
       phoneEl.classList.remove("is-in");
+      phoneEl.style.transition = "none";
+      phoneEl.style.transform = "translateY(110%) rotate(-8deg)";
       void phoneEl.offsetWidth;
-      phoneEl.classList.add("is-in");
 
-      window.setTimeout(resolve, PHONE_MS);
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          phoneEl.style.transition = "";
+          phoneEl.style.transform = "";
+          phoneEl.classList.add("is-in");
+          window.setTimeout(resolve, PHONE_MS);
+        });
+      });
     });
   }
 
